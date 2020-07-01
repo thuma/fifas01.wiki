@@ -4,7 +4,8 @@
   Klimatoptimering. Tillexempel reglerad ventilation utifrån temperatur och koldioxidhalt Värmereglering via radiatorer el eller vattenstyrda
   Optimerad belysning, både för människorna och ur energisynpunkt. Tex närvarostyrda lågenergilampor, solskydd. Konstanthållning av ljusstyrka
   Optimerad vattenförsörjning. Det skall vara samma tryck oberoende av våning Varmvattnet skall vara så varmt att legionärsbakterierna dör men inte för högt för då ökar energiförlusterna.
-  En generell och bra beskrivning av fastighetsautomation hittar man på: https://www.youtube.com/watch?v=jgRKqUkkHXg (12 minuter)
+  En generell och bra beskrivning av fastighetsautomation hittar man på: 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jgRKqUkkHXg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
   Portlås / kameror, hissar, inbrottslarm, brandlarm, boka tvättstugan på nätet menar man oftast inte när man pratar om fastighetsautomation.
 
