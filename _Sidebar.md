@@ -1,1 +1,1 @@
-Fastighetsautomation
+[Fastighetsautomation](/)
