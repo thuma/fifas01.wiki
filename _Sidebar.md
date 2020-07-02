@@ -1,1 +1,2 @@
 [Fastighetsautomation](Home)
+[Begrepp](Begrepp)
