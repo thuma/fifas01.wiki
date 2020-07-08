@@ -6,4 +6,4 @@ Fastighetsautomation är framför allt:
 [legionellabakterier](https://www.boverket.se/sv/byggande/halsa-och-inomhusmiljo/legionella-och-dricksvatten/) dör, samt att temperaturen inte är för hög för då ökar energiförlusterna och risken för brännskador.
 * Optimerad belysning, både för människorna och ur energisynpunkt så som närvarostyrda lågenergilampor, solskydd, konstanthållning av ljusstyrka.
 
-[Klipp om fastihgetsautomation](https://www.youtube.com/watch?v=jgRKqUkkHXg) (12 minuter)
+[Kipp med exempel på hur Vidingehem arbetar med fastihgetsautomation](https://www.youtube.com/watch?v=jgRKqUkkHXg) (12 minuter)
