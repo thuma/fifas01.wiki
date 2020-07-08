@@ -3,23 +3,7 @@
   * Grundläggande systemfunktioner
   * Tekniska begrepp
   * Beteckningar
-  * Symboler (enheter)
-    * Luftbehandling
-    * Värmeväxlare
-    * Panna
-    * Varmvattenberedare
-    * Spjällmotor
-    * Radiatorslinga
-    * Tidkanal
-    * Fjärrvärme
-    * Varmvattencirkulation
-    * Shuntventil
-    * Expansionskärl
-    * Säkerhetsventil
-    * Närvarostyrning
-    * Koldioxidstyrning
-    * Datorhuvudcentral
-    * Datorundercentral
+  * [Enheter med Symboler](enheter-med-symboler)
   * Driftkort
   * Regulator
   * Analoga Givare
