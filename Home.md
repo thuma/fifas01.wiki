@@ -3,7 +3,7 @@
   * Grundläggande systemfunktioner
   * Tekniska begrepp
   * Beteckningar
-  * Symboler
+  * Symboler (enheter)
     * Luftbehandling
     * Värmeväxlare
     * Panna
@@ -27,7 +27,7 @@
   * Grundläggande systemfunktioner
   * tekniska begrepp
   * beteckningar
-  * symboler
+  * symboler (enheter)
     * konstantljusreglering
     * kopplingsur
     * tidkanal
