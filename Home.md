@@ -20,6 +20,9 @@
     * Koldioxidstyrning
     * Datorhuvudcentral
     * Datorundercentral
+  * Driftkort
+  * Regulator
+  * Analoga Givare
 * Fastighetsstyrning
   * Grundläggande systemfunktioner
   * tekniska begrepp
@@ -32,4 +35,8 @@
     * skymningsrelä
     * ljusrelä
     * ljussensor
-    * ljudsensor	
+    * ljudsensor
+  * Bussar
+    * KNX
+    * Modbus
+    * Ethernet	
