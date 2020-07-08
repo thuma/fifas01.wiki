@@ -12,7 +12,4 @@
   * tekniska begrepp
   * beteckningar
   * [komponenter med symboler](komponenter-med-symboler)
-  * Bussar
-    * KNX
-    * Modbus
-    * Ethernet	
+  * [Bussar](bussar)
