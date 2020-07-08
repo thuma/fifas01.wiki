@@ -11,7 +11,7 @@
   * Grundläggande systemfunktioner
   * tekniska begrepp
   * beteckningar
-  * symboler (enheter)
+  * [komponenter med symboler](komponenter-med-symboler)
     * konstantljusreglering
     * kopplingsur
     * tidkanal
