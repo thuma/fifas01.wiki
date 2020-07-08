@@ -1,4 +1,4 @@
-# Fastighetsautomation
+# [Fastighetsautomation](Home)
 * Reglering - Värme och ventilation
   * Grundläggande systemfunktioner
   * Tekniska begrepp
