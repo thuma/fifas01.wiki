@@ -6,6 +6,8 @@
 
 # Komponenter
 * Värmeväxlare
+* Temperaturgivare
+* Trevägsstyrventil
 * Panna
 * Varmvattenberedare
 * Spjällmotor
