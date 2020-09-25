@@ -1,16 +1,21 @@
+# System
 * Luftbehandling
+* Varmvattencirkulation
+* Fjärrvärme
+* Radiatorslinga
+
+# Komponenter
 * Värmeväxlare
 * Panna
 * Varmvattenberedare
-* Fjärrvärme
 * Spjällmotor
-* Radiatorslinga
-* Tidkanal
-* Varmvattencirkulation
 * Shuntventil
 * Expansionskärl
 * Säkerhetsventil
-* Närvarostyrning
-* Koldioxidstyrning
 * Datorhuvudcentral
 * Datorundercentral
+
+# Styrning
+* Koldioxidstyrning
+* Tidkanal
+* Närvarostyrning
